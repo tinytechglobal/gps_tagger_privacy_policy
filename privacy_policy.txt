@@ -1,0 +1,154 @@
+GPS Tagger (“we”, “our”, or “us”) is committed to protecting user privacy. This Privacy Policy describes how the GPS Tagger Android application collects, uses, and handles user data in compliance with Google Play’s Data Safety requirements.
+
+By using this application, you agree to the practices described below.
+
+DATA COLLECTION OVERVIEW (PLAY DATA SAFETY)
+-------------------------------------------
+
+GPS Tagger collects limited, user-initiated data only for core app functionality.
+
+We confirm that:
+
+No personal data is collected without user action
+
+No data is sold or shared with third parties (except ads)
+
+All sensitive data remains on the user’s device
+
+DATA TYPES COLLECTED
+--------------------
+
+2.1 Photos and Media
+
+Photos are captured only when the user presses the capture button.
+
+All images are stored locally on the user’s device.
+
+Images are never uploaded, transmitted, or stored on any external server.
+
+2.2 Location Data
+
+Precise location (ACCESS_FINE_LOCATION) is accessed only when capturing an image.
+
+Location data is used solely to:
+
+Display live location
+
+Show accurate address on the captured image
+
+Location data is not stored, tracked, or shared outside the device.
+
+2.3 Advertising Data
+
+The app displays ads using Google AdMob.
+
+AdMob may collect:
+
+Advertising ID
+
+Device identifiers
+
+Basic usage data
+
+This data is collected directly by Google and handled under Google’s Privacy Policy:
+https://policies.google.com/privacy
+
+DATA USAGE PURPOSES
+-------------------
+
+Collected data is used only for:
+
+Capturing photos
+
+Tagging images with live location and address
+
+Allowing users to share or delete images
+
+Displaying advertisements
+
+Data is NOT used for:
+
+User profiling
+
+Analytics tracking by the app
+
+Background location tracking
+
+Selling or sharing personal data
+
+DATA SHARING
+------------
+
+GPS Tagger does NOT share user data with third parties.
+
+The only third-party service used is Google AdMob, which independently processes advertising-related data according to Google’s policies.
+
+DATA STORAGE AND SECURITY
+-------------------------
+
+All photos and location data remain on the user’s device.
+
+No backend servers or cloud storage are used.
+
+No data is retained after image deletion.
+
+Reasonable safeguards are followed to protect on-device data.
+
+USER CONTROL AND DATA DELETION
+------------------------------
+
+Users have full control over their data:
+
+Images can be shared manually using system share options.
+
+Images can be deleted at any time from within the app.
+
+Deleted images are permanently removed from the device.
+
+PERMISSIONS USED (EXPLICIT DISCLOSURE)
+--------------------------------------
+
+GPS Tagger requests the following permissions:
+
+android.permission.CAMERA
+Used to capture photos.
+
+android.permission.ACCESS_FINE_LOCATION
+Used to tag captured images with accurate live location.
+
+android.permission.READ_MEDIA_IMAGES (Android 13+)
+Used to access images stored on the device.
+
+android.permission.READ_EXTERNAL_STORAGE (Android 10–12)
+Used to access stored images.
+
+android.permission.INTERNET
+Used to display ads and support address resolution.
+
+All permissions are:
+
+Requested only when required
+
+Used strictly for stated functionality
+
+Revocable by the user at any time via device settings
+
+CHILDREN’S DATA
+---------------
+
+GPS Tagger does not target children and does not knowingly collect data from users under the age of 13.
+
+POLICY UPDATES
+--------------
+
+This Privacy Policy may be updated periodically.
+Updates will be reflected by revising the “Last updated” date.
+
+CONTACT INFORMATION
+-------------------
+
+For questions related to privacy or data safety:
+
+Email: tinytech.global@gmail.com
+
+App Name: GPS Tagger
